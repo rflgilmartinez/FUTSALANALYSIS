@@ -1,0 +1,3 @@
+futsalanalysis/
+├── index.html      ← Tu archivo futsalanalysis.html renombrado
+└── README.md       ← Opcional (notas de uso y atajos)
